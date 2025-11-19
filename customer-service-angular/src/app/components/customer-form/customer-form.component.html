@@ -1,0 +1,25 @@
+<div class="form-container">
+  <h2>{{ editingCustomer ? 'Edit Customer' : 'Add Customer' }}</h2>
+
+  <form [formGroup]="customerForm" (ngSubmit)="submit()">
+    <input type="number" formControlName="id" placeholder="Customer ID" required [disabled]="editingCustomer" />
+    <input type="text" formControlName="name" placeholder="Customer Name" required />
+    <input type="number" formControlName="orderId" placeholder="Order ID" required />
+    <input type="text" formControlName="phone" placeholder="Phone Number" required />
+    <input type="email" formControlName="email" placeholder="Email Address" required />
+    <input type="text" formControlName="address" placeholder="Address" required />
+    <input type="text" formControlName="city" placeholder="City" required />
+
+    <button type="submit" [disabled]="loading">
+      {{ loading ? (editingCustomer ? 'Updating...' : 'Adding...') : (editingCustomer ? 'Update Customer' : 'Add Customer') }}
+    </button>
+
+    <button type="button" (click)="onCancel()" style="margin-top:10px; background:#ddd; color:#222;" [disabled]="loading">
+      Cancel
+    </button>
+
+    <p *ngIf="errorMessage" class="form-error" style="color:#b00020; margin-top:10px;">
+      {{ errorMessage }}
+    </p>
+  </form>
+</div>

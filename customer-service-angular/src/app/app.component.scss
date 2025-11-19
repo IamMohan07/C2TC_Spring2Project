@@ -1,0 +1,26 @@
+.app-header {
+  background: linear-gradient(135deg, #002b7f, #ff0033, #002b7f);
+  background-size: 200% 200%;
+  animation: gradientShift 6s ease infinite;
+  color: white;
+  padding: 25px 0;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+.app-header h1 {
+  font-size: 2rem;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.app-footer {
+  margin-top: 60px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #444;
+  background: rgba(255, 255, 255, 0.5);
+  padding: 12px 0;
+}
+.app-content { padding: 40px 0; }

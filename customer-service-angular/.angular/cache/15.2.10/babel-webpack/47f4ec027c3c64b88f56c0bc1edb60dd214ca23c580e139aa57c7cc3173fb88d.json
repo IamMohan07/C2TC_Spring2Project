@@ -1,0 +1,1 @@
+{"ast":null,"code":"export const environment = {\n  production: false,\n  apiUrl: 'http://localhost:8080/customerservice' // change if needed or use proxy '/api/customerservice'\n};","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

@@ -1,0 +1,26 @@
+<div class="customer-list-container">
+  <h2>Customer Records</h2>
+  <p *ngIf="customers.length === 0" class="no-data">No customers available.</p>
+
+  <div class="customer-grid" *ngIf="customers.length > 0">
+    <div *ngFor="let customer of customers" class="customer-card">
+      <div class="customer-header">
+        <h3>{{ customer.name }}</h3>
+      </div>
+
+      <div class="customer-details">
+        <p><strong>ID:</strong> {{ customer.id }}</p>
+        <p><strong>Order ID:</strong> {{ customer.orderId }}</p>
+        <p><strong>Phone:</strong> {{ customer.phone }}</p>
+        <p><strong>Email:</strong> {{ customer.email }}</p>
+        <p><strong>Address:</strong> {{ customer.address }}</p>
+        <p><strong>City:</strong> {{ customer.city }}</p>
+      </div>
+
+      <div class="card-buttons">
+        <button class="edit-btn" (click)="onEdit(customer)"> Edit </button>
+        <button class="delete-btn" (click)="onDelete(customer.id)"> Delete </button>
+      </div>
+    </div>
+  </div>
+</div>
